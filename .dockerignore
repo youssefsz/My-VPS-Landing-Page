@@ -1,0 +1,5 @@
+.git
+deploy.sh
+docker-compose.yml
+Dockerfile
+.dockerignore
