@@ -17,7 +17,7 @@ services:
       retries: 3
     labels:
       - "traefik.enable=true"
-      - "traefik.http.routers.landing-blue.rule=Host(`youssef.run.place`)"
+      - "traefik.http.routers.landing-blue.rule=Host(`youssef.run.place`) || Host(`dhibi.tn`)"
       - "traefik.http.routers.landing-blue.entrypoints=websecure"
       - "traefik.http.routers.landing-blue.tls.certresolver=myresolver"
       - "traefik.http.services.landing-blue.loadbalancer.server.port=80"
@@ -40,7 +40,7 @@ services:
       retries: 3
     labels:
       - "traefik.enable=true"
-      - "traefik.http.routers.landing-green.rule=Host(`youssef.run.place`)"
+      - "traefik.http.routers.landing-green.rule=Host(`youssef.run.place`) || Host(`dhibi.tn`)"
       - "traefik.http.routers.landing-green.entrypoints=websecure"
       - "traefik.http.routers.landing-green.tls.certresolver=myresolver"
       - "traefik.http.services.landing-green.loadbalancer.server.port=80"
